@@ -1,4 +1,5 @@
 
+import { API_URL } from "./api";
 import { useEffect, useState } from "react";
 import {
     GeoJSON,
@@ -6,7 +7,7 @@ import {
 } from "react-leaflet";
 import L from "leaflet";
 
-const API_URL = "http://127.0.0.1:8000";
+
 
 const facilityTypes = [
     "Hospital",

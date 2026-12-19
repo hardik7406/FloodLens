@@ -1,7 +1,8 @@
 
+import { API_URL } from "./api";
 import { useEffect, useState } from "react";
 
-const API_URL = "http://127.0.0.1:8000";
+
 
 function RoutePlanner({ onRouteCalculated }) {
     const [facilities, setFacilities] = useState([]);

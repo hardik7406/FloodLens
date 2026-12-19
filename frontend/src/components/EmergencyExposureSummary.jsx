@@ -1,4 +1,4 @@
-
+import { API_URL } from "./api";
 import { useEffect, useState } from "react";
 
 function EmergencyExposureSummary() {
@@ -6,7 +6,7 @@ function EmergencyExposureSummary() {
     const [error, setError] = useState("");
 
     useEffect(() => {
-        fetch("http://127.0.0.1:8000/api/analysis/facility-exposure")
+        fetch(`${API_URL}/api/analysis/facility-exposure`)
             .then(response => {
                 if (!response.ok) {
                     throw new Error("Unable to load exposure data");

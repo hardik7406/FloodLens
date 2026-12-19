@@ -1,4 +1,5 @@
 
+import { API_URL } from "./api";
 import { useEffect, useState } from "react";
 
 function RainfallSimulator() {
@@ -11,7 +12,7 @@ function RainfallSimulator() {
     const [error, setError] = useState("");
     const [impactSummary, setImpactSummary] = useState(null);
 
-    const API = "http://127.0.0.1:8000";
+    const API = API_URL;
 
     useEffect(() => {
         fetch(`${API}/api/rainfall/scenarios`)
