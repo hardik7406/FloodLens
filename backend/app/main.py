@@ -28,13 +28,13 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "http://127.0.0.1:5173"
+        "http://127.0.0.1:5173",
+        "https://flood-lens-iota.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 # Location of processed geographical datasets
 DATA_DIR = Path(__file__).resolve().parent.parent / "data" / "processed"
 @lru_cache(maxsize=1)
