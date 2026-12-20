@@ -11,6 +11,11 @@ import {
 } from "react-leaflet";
 
 import "leaflet/dist/leaflet.css";
+L.Icon.Default.mergeOptions({
+    iconRetinaUrl: markerIcon2x,
+    iconUrl: markerIcon,
+    shadowUrl: markerShadow,
+});
 import MapLayers from "./mapLayers.jsx";
 import MapLegend from "./mapLegend.jsx";
 import RoutePlanner from "./RoutePlanner.jsx";
