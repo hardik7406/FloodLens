@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from "react";
+import L from "leaflet";
 
 import {
     MapContainer,
@@ -11,15 +12,20 @@ import {
 } from "react-leaflet";
 
 import "leaflet/dist/leaflet.css";
+
+import markerIcon from "leaflet/dist/images/marker-icon.png";
+import markerIcon2x from "leaflet/dist/images/marker-icon-2x.png";
+import markerShadow from "leaflet/dist/images/marker-shadow.png";
+
+import MapLayers from "./mapLayers.jsx";
+import MapLegend from "./mapLegend.jsx";
+import RoutePlanner from "./RoutePlanner.jsx";
+
 L.Icon.Default.mergeOptions({
     iconRetinaUrl: markerIcon2x,
     iconUrl: markerIcon,
     shadowUrl: markerShadow,
 });
-import MapLayers from "./mapLayers.jsx";
-import MapLegend from "./mapLegend.jsx";
-import RoutePlanner from "./RoutePlanner.jsx";
-
 function RouteDisplay({ routeResult }) {
     const map = useMap();
 
